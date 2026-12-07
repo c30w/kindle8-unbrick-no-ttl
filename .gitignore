@@ -1,0 +1,11 @@
+*.bin
+*.img
+*.imx
+*.simg
+*.iso
+*.zip
+*.7z
+*.exe
+*.dll
+*.log
+__pycache__/
